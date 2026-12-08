@@ -11,7 +11,7 @@ function IncomeStatement() {
       <p className="text-ink-soft">Kissena Baked Goods Inc.</p>
       <h1 className="font-display text-4xl leading-tight">Income Statement</h1>
       <p className="mt-2 text-lg text-ink-soft">For the year ended December 31, 20X5</p>
-      <p className="mt-4 text-ink-soft">Amounts are whole US dollars.</p>
+      <p className="mt-4 text-ink-soft">Amounts are whole US dollars. Expenses are deductions shown in parentheses. This example assumes no other income, expenses, or interest.</p>
       <h2 className="font-display text-2xl mt-10 mb-3">Results of operations</h2>
       <div className="max-w-2xl mx-auto border border-edge rounded-md bg-surface overflow-x-auto">
         <table className="w-full">
