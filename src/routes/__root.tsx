@@ -70,7 +70,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
             </nav>
           </div>
         </header>
-        <main className="max-w-5xl mx-auto px-6 py-10">{children}</main>
+        <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
         <footer className="border-t border-edge">
           <div className="max-w-5xl mx-auto px-6 py-6 text-sm text-ink-soft">
             <p>Kissena Baked Goods Inc., Astoria, Queens, New York</p>
