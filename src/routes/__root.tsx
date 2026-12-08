@@ -44,16 +44,12 @@ function RootDocument({ children }: { children: React.ReactNode }) {
               <Link to="/" className="text-ink-soft hover:text-ink"
                 activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}
                 activeOptions={{ exact: true }}>Home</Link>
-              <Link to="/income-statement"
-                className="text-ink-soft hover:text-ink"
-                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}
-                activeOptions={{ exact: true }}>
+              <Link to="/income-statement" className="text-ink-soft hover:text-ink"
+                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}>
                 Income Statement
               </Link>
-              <Link to="/balance-sheet"
-                className="text-ink-soft hover:text-ink"
-                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}
-                activeOptions={{ exact: true }}>
+              <Link to="/balance-sheet" className="text-ink-soft hover:text-ink"
+                activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}>
                 Balance Sheet
               </Link>
               <Link to="/disclosures"
