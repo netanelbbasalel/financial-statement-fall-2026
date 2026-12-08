@@ -17,36 +17,36 @@ function IncomeStatement() {
           <caption className="text-left font-semibold px-5 py-3">Results of operations</caption>
           <thead><tr>
             <th scope="col" className="text-left px-5 py-3 bg-raised">Account</th>
-            <th scope="col" className="text-right px-5 py-3 bg-raised">Amount (USD)</th>
+            <th scope="col" className="text-right px-5 py-3 bg-raised whitespace-nowrap">Amount (USD)</th>
           </tr></thead>
           <tbody>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Revenue</th>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal">Revenue</th>
               <td id="is-revenue" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">1,250,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Cost of goods sold</th>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal">Cost of goods sold</th>
               <td id="is-cogs" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">(520,000)</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Gross profit</th>
-              <td id="is-gross-profit" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">730,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal font-semibold">Gross profit</th>
+              <td id="is-gross-profit" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold">730,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Operating expenses</th>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal">Operating expenses</th>
               <td id="is-operating-expenses" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">(480,000)</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Income before taxes</th>
-              <td id="is-income-before-taxes" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">250,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal font-semibold">Income before taxes</th>
+              <td id="is-income-before-taxes" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold">250,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Income tax expense</th>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal">Income tax expense</th>
               <td id="is-income-tax" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">(50,000)</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Net income</th>
-              <td id="is-net-income" className="text-right px-5 py-3 border-t-4 border-double font-semibold bg-raised border-edge tabular-nums whitespace-nowrap">200,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t-4 border-double border-edge font-normal font-semibold bg-raised">Net income</th>
+              <td id="is-net-income" className="text-right px-5 py-3 border-t-4 border-double border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">200,000</td>
             </tr>
           </tbody>
         </table>
