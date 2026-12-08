@@ -15,7 +15,7 @@ function Home() {
            target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
           DB Sales
         </a>. It sells a wholesale line and accepts custom cake orders, including weddings.
-        {" "}<span>(The location link opens a new tab.)</span>
+        {" "}<span>(The DB Sales link opens a new tab.)</span>
       </p>
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
         Kissena Baked Goods Inc. incorporated in New York State in late 20X4
@@ -45,7 +45,7 @@ function Home() {
       </ol>
       <h2 className="font-display text-2xl mt-10 mb-3">The year in brief</h2>
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
-        In 20X5, net sales were $1,500,000 and net income was $230,000.
+        In 20X5, net sales were $1,250,000 and net income was $200,000.
         These illustrative financial statements describe the year ended December 31, 20X5.
       </p>
     </div>
