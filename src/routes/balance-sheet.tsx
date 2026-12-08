@@ -49,56 +49,49 @@ function BalanceSheet() {
           </tbody>
         </table>
       </div>
-      <h2 className="font-display text-2xl mt-10 mb-3">Liabilities</h2>
-      <div className="max-w-2xl mx-auto border border-edge rounded-md bg-surface overflow-x-auto">
+      <p className="mt-6 text-ink-soft">Retained earnings of $300,000 is reported as supplied. It does not equal this year's net income of $200,000, and this page does not reconcile the difference.</p>
+      <div className="max-w-2xl mx-auto mt-10 border border-edge rounded-md bg-surface overflow-x-auto">
         <table className="w-full">
+          <caption className="text-left font-semibold px-5 py-3">Liabilities and stockholders' equity</caption>
           <thead><tr>
-            <th scope="col" className="text-left px-5 py-3 bg-raised">Account</th>
-            <th scope="col" className="text-right px-5 py-3 bg-raised">Amount (USD)</th>
+            <th scope="col" className="text-left px-5 py-3">Account</th>
+            <th scope="col" className="text-right px-5 py-3 whitespace-nowrap">Amount (USD)</th>
           </tr></thead>
           <tbody>
+            <tr><th colSpan={2} className="text-left px-5 py-3 bg-raised">Liabilities</th></tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Accounts payable</th>
+              <th scope="row" className="text-left pl-9 pr-5 py-3 border-t border-edge font-normal">Accounts payable</th>
               <td id="bs-accounts-payable" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">120,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Notes payable</th>
+              <th scope="row" className="text-left pl-9 pr-5 py-3 border-t border-edge font-normal">Notes payable</th>
               <td id="bs-notes-payable" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">230,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Total liabilities</th>
-              <td id="bs-total-liabilities" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">350,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal font-semibold">Total liabilities</th>
+              <td id="bs-total-liabilities" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold">350,000</td>
             </tr>
-          </tbody>
-        </table>
-      </div>
-      <h2 className="font-display text-2xl mt-10 mb-3">Stockholders' equity</h2>
-      <div className="max-w-2xl mx-auto border border-edge rounded-md bg-surface overflow-x-auto">
-        <table className="w-full">
-          <thead><tr>
-            <th scope="col" className="text-left px-5 py-3 bg-raised">Account</th>
-            <th scope="col" className="text-right px-5 py-3 bg-raised">Amount (USD)</th>
-          </tr></thead>
-          <tbody>
+            <tr><th colSpan={2} className="text-left px-5 py-3 bg-raised">Stockholders' equity</th></tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Common stock</th>
+              <th scope="row" className="text-left pl-9 pr-5 py-3 border-t border-edge font-normal">Common stock</th>
               <td id="bs-common-stock" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">200,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge">Retained earnings</th>
+              <th scope="row" className="text-left pl-9 pr-5 py-3 border-t border-edge font-normal">Retained earnings</th>
               <td id="bs-retained-earnings" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">300,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Total stockholders' equity</th>
-              <td id="bs-total-equity" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">500,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-normal font-semibold">Total stockholders' equity</th>
+              <td id="bs-total-equity" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap font-semibold">500,000</td>
             </tr>
             <tr>
-              <th scope="row" className="text-left px-5 py-3 border-t border-edge font-semibold bg-raised">Total liabilities and stockholders' equity</th>
-              <td id="bs-total-liabilities-equity" className="text-right px-5 py-3 border-t-4 border-double font-semibold bg-raised border-edge tabular-nums whitespace-nowrap">850,000</td>
+              <th scope="row" className="text-left px-5 py-3 border-t-4 border-double border-edge font-normal font-semibold bg-raised">Total liabilities and stockholders' equity</th>
+              <td id="bs-total-liabilities-equity" className="text-right px-5 py-3 border-t-4 border-double border-edge tabular-nums whitespace-nowrap font-semibold bg-raised">850,000</td>
             </tr>
           </tbody>
         </table>
       </div>
+      <p className="mt-6 text-ink-soft">The displayed totals are typed. Recalculate $350,000 plus $500,000 and compare the $850,000 result with total assets. This page does not perform that calculation.</p>
     </div>
   )
 }
